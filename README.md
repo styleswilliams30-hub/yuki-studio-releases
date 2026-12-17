@@ -18,7 +18,7 @@ The 0.9.0 installer is 123,848,979 bytes. Its SHA-256 digest is `6362715b2809424
 
 ## Source and licenses
 
-Use the named release assets for the matching source. GitHub's automatic repository archives contain only this release index.
+Use the named release assets for the matching source. To build your own installer, also download the [0.9.0 packaging tools](https://github.com/styleswilliams30-hub/yuki-studio-releases/archive/refs/tags/v0.9.0-build-tools.zip) and follow the [packaging instructions](build-tools/README.md). Copy the two subfolders from build-tools into the extracted desktop source. This adds the required dependency audit and the optional installer checks.
 
 - `YukiStudio-0.9.0-Source.zip` contains the desktop application source, build instructions, installer scripts and notices.
 - `YukiStudio-0.9.0-Dependencies.zip` contains upstream source materials and provenance for the bundled dependencies.
